@@ -1,0 +1,17 @@
+/* Keep existing hero styles */
+.home-hero-img {
+  border: 5px solid white;
+  transition: transform 0.3s ease;
+}
+.home-hero-img:hover {
+  transform: scale(1.02);
+}
+
+/* New Styles */
+.text-brown {
+  color: #5D4037;
+}
+.newsletter-box {
+  background: linear-gradient(45deg, #5D4037, #8D6E63);
+  margin-bottom: 30px;
+}

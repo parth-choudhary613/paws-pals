@@ -1,13 +1,32 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Nunito:wght@400;700&display=swap');
+
+:root {
+  /* Color Palette */
+  --primary-brown: #5D4037;
+  --light-cream: #FFF8E1;
+  --accent-teal: #00897B;
+  --text-dark: #333333;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+body {
+  font-family: 'Nunito', sans-serif; /* Clean body text */
+  background-color: var(--light-cream);
+  color: var(--text-dark);
+}
+
+h1, h2, h3, h4, .navbar-brand {
+  font-family: 'Fredoka', sans-serif; /* Playful headers */
+}
+
+/* Bootstrap Overrides for our scheme */
+.btn-custom {
+  background-color: var(--primary-brown);
+  color: white;
+  border-radius: 25px;
+  padding: 10px 25px;
+}
+.btn-custom:hover {
+  background-color: #3E2723;
+  color: white;
 }
